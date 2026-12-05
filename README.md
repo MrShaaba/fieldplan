@@ -34,3 +34,7 @@ The browser does not contact external services. It neither books real crews nor 
 ## Convenience launchers
 
 From this directory, `./run.sh` starts this project and `./test.sh` runs its native test suite. These scripts change to their own directory, so they also work when invoked by absolute path.
+
+## License
+
+MIT. See `LICENSE`.
